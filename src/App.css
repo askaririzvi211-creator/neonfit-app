@@ -1,0 +1,151 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #050505;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px;
+  border-bottom: 1px solid #222;
+}
+
+.logo {
+  color: #a3ff12;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.search {
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: none;
+  background: #111;
+  color: white;
+  outline: none;
+}
+
+/* LAYOUT */
+.layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  height: calc(100vh - 70px);
+}
+
+/* SIDEBAR */
+.sidebar {
+  background: #0d0d0d;
+  padding: 15px;
+  border-right: 1px solid #222;
+  overflow-y: auto;
+}
+
+.item {
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: 0.2s;
+}
+
+.item:hover {
+  border-color: #a3ff12;
+  transform: translateX(4px);
+}
+
+.active {
+  background: rgba(163, 255, 18, 0.1);
+  border-color: #a3ff12;
+}
+
+.item-title {
+  font-weight: bold;
+}
+
+.item-sub {
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* MAIN */
+.main {
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 320px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, #000, transparent);
+}
+
+.hero-text {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+}
+
+.hero-text h2 {
+  font-size: 32px;
+  margin: 0;
+}
+
+.hero-text p {
+  color: #ccc;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 5px 10px;
+  background: #a3ff12;
+  color: black;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+/* CONTENT */
+.content {
+  margin-top: 20px;
+  background: #0f0f0f;
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid #222;
+}
+
+.step {
+  display: flex;
+  gap: 10px;
+  padding: 10px 0;
+}
+
+.step span {
+  width: 24px;
+  height: 24px;
+  background: #a3ff12;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: bold;
+}
